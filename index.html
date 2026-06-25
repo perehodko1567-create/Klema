@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Затишна кав'ярня</title>
+
+    <style>
+        .card h3 {
+            font-size: 22px;
+        }
+
+        .card p {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            font-size: 25px;
+        }
+
+        body {
+            background: #f5eee6;
+            color: #000000;
+        }
+
+
+        header {
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+                url("image.11.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        nav {
+            background: #5a3d2b;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h2 {
+            font-size: 46px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 25px;
+        }
+
+        section {
+            padding: 50px 150px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .menu {
+            display: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 100px;
+            width: 300px;
+            box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        footer {
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+                url("image.12.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 80px;
+        }
+
+        .card {
+            width: 200px;
+            height: 200px;
+            background: white;
+            border-radius: 300px;
+            text-align: center;
+            box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ Затишна кав'ярня</h1>
+        <p>Місце, де кожна чашка кави дарує тепло</p>
+    </header>
+
+    <nav>
+        <a href="#about">Про нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+
+    <div class="hero">
+        <h2>Ласкаво просимо!</h2>
+        <p>Насолоджуйтесь ароматною кавою, свіжою випічкою та затишною атмосферою.</p>
+    </div>
+
+    <section id="about">
+        <h2>Про нас</h2>
+        <br>
+        <p>
+            Наша кав'ярня створена для тих, хто любить якісну каву та приємний відпочинок.
+            Ми пропонуємо широкий вибір напоїв, десертів та теплу атмосферу для зустрічей і роботи.
+        </p>
+    </section>
+
+    <section id="menu">
+        <h2>Популярне меню</h2>
+        <br>
+        <div class="menu">
+
+            <div class="card">
+                <h3>Еспрессо</h3>
+                <p>74 грн</p>
+                <img src="image.10.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Айс Латте</h3>
+                <p>59 грн</p>
+                <img src="image.9.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Шоколад</h3>
+                <p>46 грн</p>
+                <img src="image.8.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Капучино</h3>
+                <p>76 грн</p>
+                <img src="image.7.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Латте</h3>
+                <p>89 грн</p>
+                <img src="image.6.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Чізкейк</h3>
+                <p>105 грн</p>
+                <img src="image.5.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Круасан</h3>
+                <p>60 грн</p>
+                <img src="image.4.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Пончик</h3>
+                <p>69 грн</p>
+                <img src="image.3.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Морозиво</h3>
+                <p>70 грн</p>
+                <img src="image.2.jpg" width="100">
+            </div>
+
+            <div class="card">
+                <h3>Американо</h3>
+                <p>59 грн</p>
+                <img src="image.1.jpg" width="100">
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="contacts">
+        <h2>Контакти</h2>
+        <br>
+        <p>📍 м. Рівне, вул. Віденська, 12</p>
+        <p>📞 +380 67 123 45 67</p>
+        <p>✉ coffee@example.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Затишна кав'ярня. Всі права захищені.</p>
+    </footer>
+
+</body>
+
+</html>
